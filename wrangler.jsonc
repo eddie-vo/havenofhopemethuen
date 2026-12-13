@@ -1,0 +1,13 @@
+{
+  "name": "havenofhopemethuen",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "."
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
