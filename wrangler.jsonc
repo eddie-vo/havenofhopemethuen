@@ -4,6 +4,16 @@
   "assets": {
     "directory": "."
   },
+  "routes": [
+    {
+      "pattern": "havenofhopemethuen.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.havenofhopemethuen.com",
+      "custom_domain": true
+    }
+  ],
   "observability": {
     "enabled": true,
     "traces": {
